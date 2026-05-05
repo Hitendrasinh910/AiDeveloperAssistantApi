@@ -26,7 +26,15 @@ namespace AiDeveloperAssistantApi.Helpers
                   ""score"": 0,
                   ""bugs"": [],
                   ""improvements"": [],
-                  ""securityIssues"": []
+                  ""securityIssues"": [],
+                ""diffItems"": [
+                    {{
+                      ""type"": ""added | removed | changed"",
+                      ""originalLine"": """",
+                      ""newLine"": """",
+                      ""lineNumber"": 0
+                    }}
+                  ]
                 }}
 
                 Rules:

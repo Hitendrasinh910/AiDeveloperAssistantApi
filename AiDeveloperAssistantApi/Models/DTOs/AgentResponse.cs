@@ -15,5 +15,6 @@
         public List<string> Bugs { get; set; } = new();
         public List<string> Improvements { get; set; } = new();
         public List<string> SecurityIssues { get; set; } = new();
+        public List<DiffItem> DiffItems { get; set; } = new();
     }
 }
